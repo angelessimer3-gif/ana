@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invitación Mística 🎉</title>
+
+<style>
+ @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&display=swap');
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #e9d1ff, #000000);
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  /* Fondo animado místico */
+  .stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm96NWNhZG1zbXp1bjEwY2U2c3VwMjVmaGlmc3dvNnExcGZ3ZDEwMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9pffrT1fatfOg/giphy.webp') center/cover no-repeat;
+    opacity: 0.3;
+    z-index: -1;
+  }
+
+  h1 {
+    font-size: 1.8em;
+    margin: 0.5em 0;
+    color: #fcfcfc;
+    text-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+    padding: 0 10px;
+  }
+
+  p {
+    font-size: 1.05em;
+    line-height: 1.5;
+    margin: 0.5em 0 1.5em;
+    padding: 0 15px;
+  }
+
+  .emoji {
+    font-size: 1.4em;
+    display: inline-block;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  .btn-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 90%;
+    max-width: 350px;
+    margin-top: 10px;
+  }
+
+  .btn {
+    display: block;
+    padding: 14px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #e9e9e9, #ffbfea);
+    color: rgb(66, 0, 66);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.05em;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+  }
+
+  .btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(240, 130, 255, 0.7);
+  }
+
+  footer {
+    margin-top: 25px;
+    font-size: 0.9em;
+    color: #fdfdfd;
+    padding: 0 10px 20px;
+  }
+
+  /* Ajustes para pantallas grandes */
+  @media (min-width: 768px) {
+    h1 { font-size: 2.3em; }
+    p { font-size: 1.2em; }
+    .btn { font-size: 1.1em; }
+  }
+</style>
+</head>
+<body>
+
+<div class="stars"></div>
+
+<h1>✨ ¡Estás invitado a nuestra celebración! ✨</h1>
+
+<p>🎉 Dos almas, un solo festejo 🌟<br>
+Ven a brindar por un nuevo capítulo lleno de aventuras..<br>
+🍩⭐(Prepárate para una noche llena de diversión, risas y sorpresas)🍩⭐</p>
+
+<p>
+📅 <b>Fecha</b> 17 de Octubre <br>
+📍 <b>Lugar</b> Quinta lizbeth Eventos
+</p>
+
+<div class="btn-container">
+  <a href="https://www.google.com/maps/place/Quinta+Liz/@25.8031603,-100.4977115,17.26z/data=!4m6!3m5!1s0x86629bb4a69c3d79:0x79c2b45dea72f0c!8m2!3d25.8021901!4d-100.4939016!16s%2Fg%2F11t6z8b_kl?entry=ttu&g_ep=EgoyMDI1MTAwNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn">📍 Ver ubicación</a>
+  <a href="https://www.banco.com/tu_cuenta" target="_blank" class="btn">💸 Enviar regalo</a>
+  <a href="https://wa.me/528125909734?text=Confirmo+mi+asistencia" target="_blank" class="btn">✅ Confirmar asistencia ✅ </a>
+</div>
+
+<footer>
+✨ ¡Tu presencia hará este día aún más especial! ✨
+</footer>
+
+</body>
+</html>
